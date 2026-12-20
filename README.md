@@ -1,2 +1,9 @@
-# comp201-tower-of-hanoi
-Recursive Tower of Hanoi solver in Java with step-by-step move output and total move counter.
+# Tower of Hanoi
+
+Recursive Java implementation of the classic Tower of Hanoi puzzle. Prints each disk move step-by-step and calculates the total number of moves performed.
+
+## Compile & Run
+```bash
+javac TowerOfHanoi.java
+java TowerOfHanoi
+```
